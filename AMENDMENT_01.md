@@ -1,0 +1,11 @@
+# Prospective amendment01 — literal displayed-equation diagnostic
+
+15 December2026, after native visual reading and before any scored census. The original protocol afdbce9 and its216-case primary comparison remain unchanged. No original protocol file is rewritten.
+
+Visual inspection of working-paper page21 (PDF22) confirms a focal-state shock in the numerator and the compatible-state averaged shock in every denominator term, including the focal alternative. Our original `compatible` arm instead retains the focal shock in both numerator and denominator so that each focal calculation is a normalized logit. It is therefore a **normalized source-inspired diagnostic**, not a literal reproduction of the displayed equation or of the fitted implementation.
+
+Add a sixth, secondary diagnostic named `literal_score`. At each origin/full authored state, compute the normalized logit using compatible mean shocks for every alternative. For available focal f, multiply its normalized choice probability by exp(h_f(S)-E[h_f|S_Ni]); unavailable alternatives have score zero. This implements the numerator/denominator distinction directly for our arbitrary authored shocks. Scores may exceed one or fail to sum to one and must be labeled as raw formula scores, not a probability distribution. Retain their station/origin values, error against direct and mass flags, without normalization or clipping.
+
+The authored shocks and exact joint probabilities are not fitted source residuals or empirically estimated source frequencies. This check cannot establish an error in the original paper, code, estimation constraints or Paris forecasts. No original source code/data was acquired. The original five arms and primary outcome are still needed to isolate conditioning and nonlinear averaging. The new arm is secondary and cannot replace an adverse primary result.
+
+Validate it independently by explicitly computing its numerator and denominator with scalar exponentials rather than importing the runner's ratio implementation. All six methods receive the full384-case check. The12 detailed local-state audits remain restricted to the original four state-resolved arms. The original validation tolerance and census stay fixed.

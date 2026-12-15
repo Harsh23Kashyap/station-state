@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "source_gate_complete": true,
+  "original_protocol_unchanged": true,
+  "amendment_before_outcomes": true,
+  "runner_sha256": "f7e2b2b610277a804006c6416e7511cb3dae562f8a4447f2621090195cdaee18",
+  "checker_sha256": "ff25edfb3a747984166232e7405dd5d1dc89c7fafd0d423a1bbaf7e8cbe3a3cc",
+  "protocol_sha256": "459957da4f555621d4e73f67deb2899262fd88eced13d58e39887d5e6699f7af",
+  "amendment_sha256": "ebbf725a5ff1a4b31533a4a50db24f75e827b13788e4cd4d484ccd3157d0c6dc",
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "numpy": "2.4.4",
+  "no_scored_outputs_exist": true,
+  "device": "CPU only; existing Mert MPS job untouched",
+  "scope": "Preflight and syntax checks only; no scientific results yet."
+}

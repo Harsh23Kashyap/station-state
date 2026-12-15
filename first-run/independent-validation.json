@@ -1,0 +1,11 @@
+{
+  "cases": 384,
+  "conditional_case_audits": 12,
+  "full_joint_states_per_case": 256,
+  "methods": 6,
+  "origin_station_predictions_per_method": 64512,
+  "origins_per_case": 21,
+  "passed": true,
+  "primary_cases_independently_recomputed": 216,
+  "scope": "Independent scalar arithmetic for the same frozen authored model; no external validation or field inference."
+}

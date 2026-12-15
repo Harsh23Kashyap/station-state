@@ -1,0 +1,15 @@
+{
+  "AMENDMENT_01.json": "ebbf725a5ff1a4b31533a4a50db24f75e827b13788e4cd4d484ccd3157d0c6dc",
+  "AMENDMENT_01.md": "b234a2704c9a250a84c3202e6c152fa86e77585f2f47230c028f31e57e933109",
+  "FINAL_PREFLIGHT.json": "a40de58b35955d8a034ba3a2aa0eac43ac3b97c6cc48aeb5c9685406adc343b6",
+  "PROTOCOL.json": "459957da4f555621d4e73f67deb2899262fd88eced13d58e39887d5e6699f7af",
+  "PROTOCOL.md": "9d9cd3c86935b93f0849cb7015f687b8bbe86368ada2cbc3185449a287664ad6",
+  "check_study.py": "ff25edfb3a747984166232e7405dd5d1dc89c7fafd0d423a1bbaf7e8cbe3a3cc",
+  "first-run/audit-selection.json": "a9772d77468c06a0b5ec97d0ba363d677fd2e3aa58f9e71981fd31bf6c82f5ae",
+  "first-run/cases.json": "46ae2cf0932cc84bc780512cb276797a7952662635e4a6138a35dccb19477f9d",
+  "first-run/independent-validation.json": "76dacc9753706fa0b994fcd94f4ab36169908677980ed78d324687b224f073ba",
+  "first-run/summary.json": "fb8d79cf53dfd561f788e730b4746f8c2816b3e4d8cdf043a13cfc30d8c536d8",
+  "first-run/terminal.json": "891198c12eef7cded265be9df3d74289e45524f2b689b92e974333cdf0e9dc3e",
+  "run_study.py": "f7e2b2b610277a804006c6416e7511cb3dae562f8a4447f2621090195cdaee18",
+  "sources/visual-reading.json": "318a5b4848bf091950b4460900566403bf4fa17e2b1c881757d77888b7bb33b2"
+}

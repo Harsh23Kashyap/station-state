@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "files": [
+    {
+      "file": "cases.json",
+      "byte_equal": true,
+      "sha256": "46ae2cf0932cc84bc780512cb276797a7952662635e4a6138a35dccb19477f9d"
+    },
+    {
+      "file": "summary.json",
+      "byte_equal": true,
+      "sha256": "fb8d79cf53dfd561f788e730b4746f8c2816b3e4d8cdf043a13cfc30d8c536d8"
+    },
+    {
+      "file": "terminal.json",
+      "byte_equal": true,
+      "sha256": "891198c12eef7cded265be9df3d74289e45524f2b689b92e974333cdf0e9dc3e"
+    },
+    {
+      "file": "audit-selection.json",
+      "byte_equal": true,
+      "sha256": "a9772d77468c06a0b5ec97d0ba363d677fd2e3aa58f9e71981fd31bf6c82f5ae"
+    },
+    {
+      "file": "independent-validation.json",
+      "byte_equal": true,
+      "sha256": "76dacc9753706fa0b994fcd94f4ab36169908677980ed78d324687b224f073ba"
+    }
+  ],
+  "scientific_seal_files_unchanged": 13,
+  "scope": "Full local CPU run and independent scalar checker repeated; five outputs/proofs byte-identical. Started-head and runtime metadata intentionally differ. No hosted/UI checks."
+}

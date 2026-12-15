@@ -1,0 +1,9 @@
+{
+  "id": "amendment01",
+  "before_any_scored_outcomes": true,
+  "original_protocol_unchanged": true,
+  "primary_unchanged": true,
+  "methods": 6,
+  "secondary_added": "literal_score",
+  "amendment_md_sha256": "b234a2704c9a250a84c3202e6c152fa86e77585f2f47230c028f31e57e933109"
+}

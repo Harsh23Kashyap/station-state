@@ -1,0 +1,37 @@
+{
+  "absolute_tolerance": 1e-10,
+  "audit_cases": 12,
+  "audit_selection": "lowest_sha256_compatible-state-v1|case_id",
+  "availability_models": [
+    "independent",
+    "common",
+    "opposed",
+    "strong_common"
+  ],
+  "cases": 384,
+  "complete_states_per_case": 256,
+  "date": "2026-12-15",
+  "distance_penalties": [
+    -2,
+    -5
+  ],
+  "layouts": 12,
+  "no_gpu": true,
+  "no_outreach": true,
+  "origins": 21,
+  "primary": "conditional_utility_mean_error_minus_compatible_utility_mean_error_on_all_correlated_nonzero_amplitude_cases",
+  "primary_cases": 216,
+  "protocol_md_sha256": "9d9cd3c86935b93f0849cb7015f687b8bbe86368ada2cbc3185449a287664ad6",
+  "shock_amplitudes": [
+    0,
+    0.25,
+    0.75,
+    1.5
+  ],
+  "source_pdf_sha256": "9ec102a9240d5fdcfe299c22932c4508b24d0a3a12dfd8ae704d79f6f7ea8334",
+  "source_version": "INSEAD2015/08/TOM_2015-01-26",
+  "stations": 8,
+  "uncertainty": "finite_authored_census_no_population_CI",
+  "version": "compatible-state-v1",
+  "visual_source_gate": "required_pending"
+}
