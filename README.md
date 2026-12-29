@@ -1,5 +1,7 @@
 # Station State
 
+[Open the public station desk](https://harsh23kashyap.github.io/station-state/) · [Read the findings](FINDINGS.md) · [Inspect the protocol](PROTOCOL.json)
+
 A saved-case assumption desk after Kabra, Belavina and Girotra’s *Bike-Share Systems: Accessibility and Availability* (INSEAD working paper 2015/08/TOM, January 26, 2015).
 
 Inspect an authored eight-station network, compare six calculations, review twelve prospectively selected conditional audits, and export a complete saved case with a separate personal note. All review storage stays in your browser.

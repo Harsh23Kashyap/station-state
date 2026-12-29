@@ -1,7 +1,9 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A saved-case workbench for reviewing local-state assumptions in an authored bike-share model."><title>Station State — a bike-share assumption desk</title><style id="app-style">:root{--paper:#f6f2e8;--panel:#e8e1cf;--ink:#253641;--muted:#53616a;--accent:#8c3c16;--line:#74766e;--focus:#365f8a;color-scheme:light;font-family:system-ui,-apple-system,sans-serif;font-size:17px}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);line-height:1.6}body.dark{--paper:#17252c;--panel:#283b43;--ink:#f6f2e8;--muted:#bdcaca;--accent:#ffbc8a;--line:#9ba9a7;--focus:#a8d2ff;color-scheme:dark}button,input,select,textarea{font:inherit;color:inherit}button,a,input,select,textarea{touch-action:manipulation}button{cursor:pointer;background:transparent;border:1px solid var(--line);padding:.5rem .85rem;min-height:44px}button:hover,a.primary:hover{background:var(--panel)}button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}:focus-visible{outline:3px solid var(--focus);outline-offset:4px}a{color:var(--accent);text-underline-offset:.2em}header,main,footer{width:min(1280px,calc(100% - 64px));margin:auto}header{display:flex;align-items:center;gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}header>span{font-size:.875rem;color:var(--muted)}header button{margin-left:auto}.brand{font-weight:850;letter-spacing:.08em;color:var(--ink);text-decoration:none}.skip{position:fixed;top:-100px;z-index:100;background:var(--paper);padding:16px}.skip:focus{top:8px}.opening{position:relative;max-width:980px;padding:40px 0 40px}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.875rem;font-weight:700;color:var(--accent)}h1{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em;font-size:clamp(2.5rem,5vw,4.1rem);line-height:1.06;margin:20px 0 24px}h2{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.2;letter-spacing:-.035em;margin:12px 0 24px}h3{font-size:1.35rem;line-height:1.3;margin:8px 0 20px}.lede{max-width:650px;font-size:1.2rem;color:var(--muted)}.finding{display:flex;align-items:center;gap:32px;margin:32px 0 16px;border-left:3px solid var(--accent);padding-left:24px;max-width:760px}.finding strong{font-size:3rem;line-height:1.1;letter-spacing:-.04em}.finding strong span{display:block;font-size:.875rem;letter-spacing:0;font-weight:500;margin-top:8px;white-space:nowrap}.finding p{max-width:420px}.boundary,.caption{font-size:.875rem;color:var(--muted)}.boundary{max-width:700px;margin-bottom:28px}.primary{background:var(--ink);color:var(--paper);border:1px solid var(--ink);display:inline-flex;gap:32px;align-items:center;text-decoration:none;padding:.7rem 1rem}.primary:hover{color:var(--ink)}.workspaces{display:flex;border-top:1px solid var(--line);border-bottom:1px solid var(--line);gap:8px;padding:12px 0}.workspaces button{border:0}.workspace{padding:48px 0 64px;scroll-margin-top:16px}.workspace[hidden],[hidden]{display:none!important}.section-head{display:flex;align-items:center;justify-content:space-between;gap:24px}.section-head>p{font-family:monospace;font-size:.875rem;overflow-wrap:anywhere}#settings{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;margin:16px 0 24px}fieldset{border:0;padding:0;margin:0;min-width:0}legend,label{font-size:.9375rem;font-weight:650;margin-bottom:8px}fieldset button{padding:.4rem .7rem;margin:0 4px 6px 0;font-size:.9375rem}#layouts{display:grid;grid-template-columns:repeat(12,1fr);gap:4px}#layouts button{padding:0;margin:0}.map-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;padding-top:24px;border-top:1px solid var(--line)}.map-heading{display:flex;justify-content:space-between;gap:16px}.map-heading span{font-size:.875rem;color:var(--muted)}#map{background:var(--panel);border-bottom:3px solid var(--ink)}svg{width:100%;display:block}svg text{fill:var(--ink);font-family:monospace;font-size:14px}.selectors{display:flex;gap:24px;margin-top:20px}.selectors label{display:flex;gap:8px;align-items:center}select,input,textarea{background:var(--paper);border:1px solid var(--line);padding:.5rem;max-width:100%}.comparison{padding-top:4px}.method{margin-bottom:18px}.method-title{display:flex;justify-content:space-between;gap:12px;font-size:.9375rem}.track{height:9px;background:var(--panel);margin-top:7px}.bar{height:100%;background:var(--ink)}.method.raw .bar{background:var(--accent)}.method-value{font-family:monospace;white-space:nowrap}.audit{border-top:1px solid var(--line);margin-top:48px;padding-top:32px}details{border-top:1px solid var(--line);padding:20px 0}summary{cursor:pointer;font-weight:650;min-height:36px}dl{max-width:850px}dt{font-weight:700;margin-top:18px}dd{margin:4px 0 0;color:var(--muted)}.table-scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:.9375rem}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}th{font-weight:650}.sequence{display:grid;grid-template-columns:100px 1fr;gap:16px 24px;align-items:center;margin:28px 0;padding:24px;background:var(--panel)}.sequence>div:last-child{grid-column:2;display:flex;flex-wrap:wrap;gap:8px}#step-picture{height:80px;border:2px solid var(--accent);display:grid;place-items:center;font-size:2rem;font-family:monospace}.sequence.running #step-picture{animation:pulse .7s ease-out 1}@keyframes pulse{from{transform:scale(.9);opacity:.5}to{transform:scale(1);opacity:1}}.review{display:grid;grid-template-columns:1fr 1.3fr;gap:48px;border-top:1px solid var(--line);padding-top:32px;margin-top:40px}textarea{display:block;width:100%;resize:vertical;margin:8px 0 16px}.actions{display:flex;flex-wrap:wrap;gap:8px}#case-list{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:20px 0}#case-list button{text-align:left;overflow-wrap:anywhere;padding:16px}#case-list small{display:block;color:var(--muted);margin-top:8px}footer{display:flex;justify-content:space-between;gap:24px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:.875rem}#proof{max-width:850px}#status{color:var(--muted);overflow-wrap:anywhere}@media(max-width:900px){#settings{grid-template-columns:1fr}.map-grid{grid-template-columns:1fr;gap:28px}.review{grid-template-columns:1fr;gap:16px}#case-list{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){header,main,footer{width:calc(100% - 32px)}header{gap:12px;flex-wrap:wrap}header>span{display:none}.opening{padding:40px 0}.finding{align-items:flex-start;gap:16px;padding-left:16px;flex-direction:column}.finding p{margin:0}.workspaces{gap:0;flex-direction:column}.workspaces button{text-align:left}.section-head{align-items:flex-start;flex-direction:column;gap:4px}.workspace{padding-top:32px}#layouts{grid-template-columns:repeat(6,1fr)}.selectors{flex-wrap:wrap;gap:8px}.map-heading{flex-direction:column;gap:0}.map-heading h3{margin-bottom:0}.map-heading span{margin-bottom:12px}.sequence{grid-template-columns:64px 1fr;padding:16px;gap:12px}.sequence>div:last-child{grid-column:1/-1}#case-list{grid-template-columns:1fr}footer{flex-direction:column;gap:8px}.actions button{width:100%;justify-content:center}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}}body.motion-off *{animation:none!important}@media print{header button,.workspaces,#settings,.actions,.sequence button,footer{display:none}.workspace[hidden]{display:none!important}body{background:white;color:black}.map-grid,.review{display:block}}
 html{font-size:calc(17px * var(--font-scale,1))}#ui-toolbar{position:relative!important;bottom:auto!important;right:auto!important;width:fit-content;margin:24px auto;flex-wrap:wrap;cursor:default!important;background:var(--panel)!important;border:1px solid var(--line);border-radius:0!important;touch-action:auto!important}#ui-toolbar button{min-width:44px;min-height:44px}#size-label{font-size:.875rem!important;opacity:1!important}#ui-edit-bar{max-height:48vh;overflow:auto;color:#253641}#ui-editor-modal{color:#f6f2e8}#ui-edit-bar svg,#ui-toolbar svg{width:14px;height:14px}#ui-editor-modal textarea{font-size:16px!important}body:has(#ui-edit-bar[style*="display: flex"]) #ui-content{padding-top:200px}
 #ui-edit-bar button{color:#253641!important;min-height:44px;min-width:36px}#ui-edit-bar button[onclick="saveEdits()"],#ui-edit-bar button[onclick="downloadEdits()"]{color:#fff!important}#ui-edit-bar select{color:#253641!important;background:#fff!important;min-height:44px}#ui-edit-bar button svg{color:#253641;stroke:currentColor}#ui-edit-bar>div:first-child{flex-wrap:wrap;gap:8px}#ui-edit-bar>div{flex-shrink:0}#ui-edit-bar [id$="-panel"] button{min-width:24px;min-height:24px}
-</style><script type="module" src="app.js"></script></head><body><a class="skip" href="#desk">Skip to the station desk</a><header><a class="brand" href="#">STATION / STATE</a><span>A bike-share assumption desk</span><button id="theme" aria-pressed="false">Dark view</button></header><main><div id="ui-content"><section class="opening"><div class="eyebrow">A study after Kabra, Belavina &amp; Girotra</div><h1>What does a local state<br>leave out?</h1><p class="lede">A station can look available while its neighbours tell a different story. Inspect how that missing context changes a choice calculation.</p><div class="finding"><strong>0.0252<span>percentage points</span></strong><p>Lower mean error with conditional weighting in 216 authored cases. Exact joint-state evaluation remains the reference.</p></div><p class="boundary">A finite simulation with known probabilities. No Paris field data, fitted demand model or empirical ridership claim.</p><a class="primary" href="#desk">Inspect a station system <span aria-hidden="true">↗</span></a></section></div><nav class="workspaces" aria-label="Workspaces"><button data-workspace="desk" aria-pressed="true">01 / Station desk</button><button data-workspace="census" aria-pressed="false">02 / All saved systems</button><button data-workspace="proof" aria-pressed="false">03 / Source &amp; limits</button></nav><section id="desk" tabindex="-1" class="workspace"><div class="section-head"><div><div class="eyebrow">Choose the assumptions</div><h2>One system. Six calculations.</h2></div><p id="case-label"></p></div><div id="settings"></div><p id="status" role="status">Loading the saved system…</p><button id="retry" hidden>Retry verified loading</button><div id="evidence" hidden><div class="map-grid"><div><div class="map-heading"><h3>The authored network</h3><span>Metres · not a city map</span></div><div id="map"></div><div class="selectors"><label>Inspect station <select id="station"></select></label><label>Inspect origin <select id="origin"></select></label></div><p class="caption">Squares are stations; circles are origins. Lines connect the selected origin to its three nearby stations.</p></div><div class="comparison"><div class="eyebrow">Saved evidence</div><h3 id="comparison-title"></h3><div id="bars"></div><p class="caption">Station choice, averaged across the 21 origins. The raw literal score is secondary and is not a normalized probability.</p><details><summary>Exact values for the selected origin</summary><div id="origin-values"></div></details></div></div><section class="audit"><div class="section-head"><div><div class="eyebrow">Look inside the calculation</div><h3>Which states are being combined?</h3></div><button id="open-audit">Open a conditional audit</button></div><p id="audit-note"></p><div id="audit-data"></div><div class="sequence"><div id="step-picture" aria-hidden="true"></div><p id="step-copy"></p><div><button id="play">Play explanation</button><button id="next">Next step</button><button id="stop">Stop</button><button id="motion" aria-pressed="false">Motion off</button></div></div></section><section class="review"><div><div class="eyebrow">Your assumption review</div><h3>Keep the question, with its evidence.</h3><p>Save a view and a note on this device, or export the complete verified case for someone else to inspect.</p></div><div><label for="note">Review note</label><textarea id="note" rows="4" maxlength="10000" placeholder="Which assumption would you check against field observations?"></textarea><div class="actions"><button id="save">Save review</button><button id="undo">Undo view change</button><button id="clear">Clear saved review</button><button id="export" class="primary">Export verified case</button></div></div></section></div></section><section id="census" class="workspace" hidden><div class="eyebrow">The complete finite census</div><h2>384 systems, not a sample of cities.</h2><p>Twelve layouts × four availability distributions × four shock amplitudes × two distance penalties. Twelve conditional audits were chosen by hash before scoring.</p><label for="search">Find a saved system</label><input id="search" type="search" placeholder="Try opposed, l09 or a0.75"><p id="search-count" role="status"></p><div id="case-list"></div><button id="more">Show more systems</button></section><section id="proof" class="workspace" hidden><div class="eyebrow">What this can—and cannot—say</div><h2>A test of assumptions, with a known answer.</h2><p>The direct calculation enumerates all 256 availability states. Conditional weighting keeps more of that context than a normalized, source-inspired compatible-state approximation. Across the 216 prespecified correlated, nonzero-shock cases, error was lower in every case. The absolute effect is small.</p><details open><summary>Six calculations, explicitly separated</summary><dl><dt>Direct enumeration</dt><dd>The reference under the authored, known joint distribution.</dd><dt>Normalized compatible means</dt><dd>Neighbour shock means use the nearby-state condition. The focal shock stays fixed in numerator and denominator. This is a source-inspired diagnostic, not the paper’s displayed equation.</dd><dt>Local conditional means</dt><dd>Uses the full local-state condition, but still averages shocks before the nonlinear choice calculation.</dd><dt>Conditional mixture</dt><dd>Mixes complete conditional choice probabilities. Agreement with direct evaluation is an oracle identity under known probabilities, not a new estimator.</dd><dt>Dependency cache</dt><dd>Enumerates the union of relevant dependencies. Equality is checked; fewer states do not establish a runtime improvement.</dd><dt>Literal raw score</dt><dd>A separate diagnostic follows the displayed numerator/denominator distinction. It is not a normalized probability. No aggregate mass violation was observed in these 384 cases; that does not establish normalization in general.</dd></dl></details><details><summary>Paper version and reproducibility</summary><p><a href="https://sites.insead.edu/facultyresearch/research/doc.cfm?did=55916">Bike-Share Systems: Accessibility and Availability</a>, Kabra, Belavina and Girotra. INSEAD working paper 2015/08/TOM, January 26, 2015. The complete working-paper text, figures and tables were read. The final 2020 journal text was not accessible and is not substituted for this version.</p><p>Original field data, fitted residuals and estimation code were not acquired. Geometry, utilities, shocks and availability probabilities here are authored. A prospective protocol and amendment preceded outcomes. An independent scalar checker and a fresh complete repeat validate the saved results.</p><p>There is no population confidence interval for this finite authored census, no causal city inference and no claim that the original fitted model is improved or incorrect.</p></details></section></main><footer><span>Station State · Harsh Kashyap</span><a href="#proof" id="source-link">Source and study limits</a><span>Local review only · nothing is submitted</span></footer><!-- WYSIWYG Edit Bar (hidden by default) -->
+
+.eyebrow{letter-spacing:0;text-transform:none;font-weight:600}.brand{letter-spacing:0}button:disabled{cursor:default;opacity:.55}#ui-toolbar button{min-width:44px}#ui-edit-bar button[title]{min-width:44px}#ui-edit-bar select{font-size:14px}#ui-editor-modal>div>div:first-child{flex-wrap:wrap;gap:12px}#ui-editor-modal button{min-height:44px}#ui-editor-modal button:focus-visible{outline:3px solid #ffbc8a}#ui-editor-modal textarea{color:#f6f2e8!important}#tab-content,#tab-styles{color:#bdcaca!important}#ui-edit-bar>div:first-child>div{flex-wrap:wrap}#ui-edit-bar>div:first-child>div:first-child>span{color:#253641!important}.table-scroll{outline-offset:4px}.method-title{flex-wrap:wrap}.method-title>span:first-child{min-width:0}#settings legend{max-width:100%}
+</style><script type="module" src="app.js?v=b8c2e15d2959"></script></head><body><a class="skip" href="#desk">Skip to the station desk</a><header><a class="brand" href="#">STATION / STATE</a><span>A bike-share assumption desk</span><button id="theme" aria-pressed="false">Dark view</button></header><main><div id="ui-content"><section class="opening"><div class="eyebrow">A study after Kabra, Belavina &amp; Girotra</div><h1>What does a local state<br>leave out?</h1><p class="lede">A station can look available while its neighbours tell a different story. Inspect how that missing context changes a choice calculation.</p><div class="finding"><strong>0.0252<span>percentage points</span></strong><p>Lower mean error with conditional weighting in 216 authored cases. Exact joint-state evaluation remains the reference.</p></div><p class="boundary">A finite simulation with known probabilities. No Paris field data, fitted demand model or empirical ridership claim.</p><a class="primary" href="#desk">Inspect a station system <span aria-hidden="true">↗</span></a></section></div><nav class="workspaces" aria-label="Workspaces"><button data-workspace="desk" aria-pressed="true">Station desk</button><button data-workspace="census" aria-pressed="false">Saved systems</button><button data-workspace="proof" aria-pressed="false">Source &amp; limits</button></nav><section id="desk" tabindex="-1" class="workspace"><div class="section-head"><div><div class="eyebrow">Choose the assumptions</div><h2>Compare six calculations.</h2></div><p id="case-label"></p></div><div id="settings"></div><p id="status" role="status">Loading the saved system…</p><button id="retry" hidden>Retry verified loading</button><div id="evidence" hidden><div class="map-grid"><div><div class="map-heading"><h3>The authored network</h3><span>Metres · not a city map</span></div><div id="map"></div><div class="selectors"><label>Inspect station <select id="station"></select></label><label>Inspect origin <select id="origin"></select></label></div><p class="caption">Squares are stations; circles are origins. Lines connect the selected origin to its three nearby stations.</p></div><div class="comparison"><div class="eyebrow">Saved evidence</div><h3 id="comparison-title"></h3><div id="bars"></div><p class="caption">Station choice, averaged across the 21 origins. The raw literal score is secondary and is not a normalized probability.</p><details><summary>Exact values for the selected origin</summary><div id="origin-values"></div></details></div></div><section class="audit"><div class="section-head"><div><div class="eyebrow">Look inside the calculation</div><h3>Which states are being combined?</h3></div><button id="open-audit">Open a conditional audit</button></div><p id="audit-note"></p><div id="audit-data"></div><div class="sequence"><div id="step-picture" aria-hidden="true"></div><p id="step-copy"></p><div><button id="play">Play explanation</button><button id="next">Next step</button><button id="stop">Stop</button><button id="motion" aria-pressed="false">Motion off</button></div></div></section><section class="review"><div><div class="eyebrow">Your assumption review</div><h3>Review this system.</h3><p>Save a view and a note on this device, or export the complete verified case for someone else to inspect.</p></div><div><label for="note">Review note</label><textarea id="note" rows="4" maxlength="10000" placeholder="Which assumption would you check against field observations?"></textarea><div class="actions"><button id="save">Save review</button><button id="undo">Undo view change</button><button id="clear">Clear saved review</button><button id="export" class="primary">Export verified case</button></div></div></section></div></section><section id="census" class="workspace" hidden><div class="eyebrow">The complete finite census</div><h2>The 384 saved systems</h2><p>Twelve layouts × four availability distributions × four shock amplitudes × two distance penalties. Twelve conditional audits were chosen by hash before scoring.</p><label for="search">Find a saved system</label><input id="search" type="search" placeholder="Try opposed, l09 or a0.75"><p id="search-count" role="status"></p><div id="case-list"></div><button id="more">Show more systems</button></section><section id="proof" class="workspace" hidden><div class="eyebrow">Study scope</div><h2>A test of assumptions, with a known answer.</h2><p>The direct calculation enumerates all 256 availability states. Conditional weighting keeps more of that context than a normalized, source-inspired compatible-state approximation. Across the 216 prespecified correlated, nonzero-shock cases, error was lower in every case. The absolute effect is small.</p><details open><summary>Six calculations, explicitly separated</summary><dl><dt>Direct enumeration</dt><dd>The reference under the authored, known joint distribution.</dd><dt>Normalized compatible means</dt><dd>Neighbour shock means use the nearby-state condition. The focal shock stays fixed in numerator and denominator. This is a source-inspired diagnostic, not the paper’s displayed equation.</dd><dt>Local conditional means</dt><dd>Uses the full local-state condition, but still averages shocks before the nonlinear choice calculation.</dd><dt>Conditional mixture</dt><dd>Mixes complete conditional choice probabilities. Agreement with direct evaluation is an oracle identity under known probabilities, not a new estimator.</dd><dt>Dependency cache</dt><dd>Enumerates the union of relevant dependencies. Equality is checked; fewer states do not establish a runtime improvement.</dd><dt>Literal raw score</dt><dd>A separate diagnostic follows the displayed numerator/denominator distinction. It is not a normalized probability. No aggregate mass violation was observed in these 384 cases; that does not establish normalization in general.</dd></dl></details><details><summary>Paper version and reproducibility</summary><p><a href="https://sites.insead.edu/facultyresearch/research/doc.cfm?did=55916">Bike-Share Systems: Accessibility and Availability</a>, Kabra, Belavina and Girotra. INSEAD working paper 2015/08/TOM, January 26, 2015. The complete working-paper text, figures and tables were read. The final 2020 journal text was not accessible and is not substituted for this version.</p><p>Original field data, fitted residuals and estimation code were not acquired. Geometry, utilities, shocks and availability probabilities here are authored. A prospective protocol and amendment preceded outcomes. An independent scalar checker and a fresh complete repeat validate the saved results.</p><p>There is no population confidence interval for this finite authored census, no causal city inference and no claim that the original fitted model is improved or incorrect.</p></details></section></main><footer><span>Station State · Harsh Kashyap</span><a href="#proof" id="source-link">Source and study limits</a><span>Local review only · nothing is submitted</span></footer><!-- WYSIWYG Edit Bar (hidden by default) -->
 <div
   id="ui-edit-bar"
   style="
@@ -649,7 +651,7 @@ html{font-size:calc(17px * var(--font-scale,1))}#ui-toolbar{position:relative!im
     ></div>
     <!-- Font Family -->
     <select
-      onchange="applyFont(this.value);this.selectedIndex=0;"
+      aria-label="Presentation font" onchange="applyFont(this.value);this.selectedIndex=0;"
       style="
         height: 28px;
         border: none;
@@ -1070,7 +1072,7 @@ html{font-size:calc(17px * var(--font-scale,1))}#ui-toolbar{position:relative!im
     ></div>
     <!-- Heading Level -->
     <select
-      onchange="applyHeading(this.value);this.selectedIndex=0;"
+      aria-label="Presentation heading" onchange="applyHeading(this.value);this.selectedIndex=0;"
       title="Heading level"
       style="
         height: 28px;
@@ -1276,6 +1278,7 @@ html{font-size:calc(17px * var(--font-scale,1))}#ui-toolbar{position:relative!im
 </div>
 <div
   id="ui-editor-modal"
+  role="dialog" aria-modal="true" aria-label="Edit presentation source"
   style="
     display: none;
     position: fixed;
@@ -1378,7 +1381,7 @@ html{font-size:calc(17px * var(--font-scale,1))}#ui-toolbar{position:relative!im
     </div>
     <div style="flex: 1; position: relative; overflow: hidden">
       <textarea
-        id="editor-area"
+        id="editor-area" aria-label="Presentation source"
         spellcheck="false"
         style="
           width: 100%;
@@ -1577,7 +1580,7 @@ html{font-size:calc(17px * var(--font-scale,1))}#ui-toolbar{position:relative!im
   try {
     fs = parseFloat(localStorage.getItem("station-state-font-scale") || "1");
   } catch {}
-  if (!Number.isFinite(fs)) fs = 1;
+  if (!Number.isFinite(fs) || fs < 0.5 || fs > 2.5) fs = 1;
   document.documentElement.style.setProperty("--font-scale", fs);
   document.getElementById("size-label").textContent =
     Math.round(fs * 100) + "%";
@@ -1649,36 +1652,27 @@ html{font-size:calc(17px * var(--font-scale,1))}#ui-toolbar{position:relative!im
   }
 
   function downloadEdits() {
-    const content = document.getElementById("ui-content");
-    const snapshot = document.querySelector("main").cloneNode(true);
-    snapshot
-      .querySelectorAll("button,input,select,textarea")
-      .forEach((el) => (el.disabled = true));
-    const notice = document.createElement("p");
-    notice.textContent =
-      "Static presentation snapshot. Controls are inactive; use the original application to change the review.";
-    snapshot.prepend(notice);
-    snapshot.querySelectorAll("[contenteditable]").forEach(el => el.removeAttribute("contenteditable"));
-    snapshot.querySelectorAll("script").forEach(el => el.remove());
-    snapshot.querySelectorAll("*").forEach(el => { for (const a of Array.from(el.attributes)) if (a.name.startsWith("on")) el.removeAttribute(a.name); });
-    const styleEl = document.getElementById("app-style");
-    const html =
-      '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>' +
-      document.title +
-      "</title>\n<style>\n" +
-      (styleEl ? styleEl.textContent : "") +
-      "\n</style>\n</head>\n<body>\n" +
-      snapshot.innerHTML +
-      "\n</body>\n</html>";
-    const blob = new Blob([html], { type: "text/html" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download =
-      (document.title || "page").replace(/[^a-z0-9-]/gi, "-").toLowerCase() +
-      ".html";
-    a.click();
-    URL.revokeObjectURL(url);
+    const original = document.querySelector('main');
+    const snapshot = original.cloneNode(true);
+    const originals = original.querySelectorAll('input,select,textarea');
+    snapshot.querySelectorAll('input,select,textarea').forEach((el,i) => {
+      const source = originals[i];
+      if(el.tagName === 'TEXTAREA') el.textContent = source.value;
+      else if(el.tagName === 'SELECT') Array.from(el.options).forEach((option,j) => option.toggleAttribute('selected',source.options[j].selected));
+      else { el.setAttribute('value',source.value); el.toggleAttribute('checked',source.checked); }
+    });
+    snapshot.querySelectorAll('button,input,select,textarea').forEach(el => el.disabled = true);
+    snapshot.querySelectorAll('[contenteditable]').forEach(el => el.removeAttribute('contenteditable'));
+    snapshot.querySelectorAll('script').forEach(el => el.remove());
+    snapshot.querySelectorAll('*').forEach(el => { for(const a of Array.from(el.attributes)) if(a.name.startsWith('on')) el.removeAttribute(a.name); });
+    const doc = document.implementation.createHTMLDocument(document.title);
+    const viewport = doc.createElement('meta'); viewport.name='viewport';viewport.content='width=device-width,initial-scale=1';doc.head.append(viewport);
+    const style = doc.createElement('style');style.textContent=document.getElementById('app-style').textContent;doc.head.append(style);
+    doc.documentElement.lang='en';doc.documentElement.style.setProperty('--font-scale',fs);
+    doc.body.className=document.body.className;
+    const notice=doc.createElement('p');notice.textContent='Static presentation snapshot. Controls are inactive; use the original application to change the review.';snapshot.prepend(notice);doc.body.append(snapshot);
+    const url=URL.createObjectURL(new Blob(['<!doctype html>\n'+doc.documentElement.outerHTML],{type:'text/html'}));
+    const a=document.createElement('a');a.href=url;a.download='station-state-static.html';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
   }
 
   // Formatting helpers
@@ -1811,7 +1805,7 @@ html{font-size:calc(17px * var(--font-scale,1))}#ui-toolbar{position:relative!im
   // Source editor (secondary)
   let editorTab = "content",
     editorContentCache = "",
-    editorStylesCache = "";
+    editorStylesCache = "", sourceFocus = null, sourceInert = [];
 
   function openSourceEditor() {
     const content = document.getElementById("ui-content");
@@ -1822,10 +1816,12 @@ html{font-size:calc(17px * var(--font-scale,1))}#ui-toolbar{position:relative!im
     document.getElementById("editor-area").value = editorContentCache;
     updateEditorTabs();
     updateLineNumbers();
-    document.getElementById("ui-editor-modal").style.display = "block";
+    const modal=document.getElementById("ui-editor-modal");sourceFocus=document.activeElement;
+    sourceInert=Array.from(document.body.children).filter(el=>el!==modal&&!el.inert);sourceInert.forEach(el=>el.inert=true);
+    modal.style.display="block";document.getElementById("editor-area").focus();
   }
   function closeSourceEditor() {
-    document.getElementById("ui-editor-modal").style.display = "none";
+    document.getElementById("ui-editor-modal").style.display="none";sourceInert.forEach(el=>el.inert=false);sourceInert=[];sourceFocus?.focus();
   }
   function switchEditorTab(tab) {
     const area = document.getElementById("editor-area");
@@ -1862,20 +1858,10 @@ html{font-size:calc(17px * var(--font-scale,1))}#ui-toolbar{position:relative!im
     if (styleEl) styleEl.textContent = editorStylesCache;
     closeSourceEditor();
   }
-  document
-    .getElementById("editor-area")
-    .addEventListener("keydown", function (e) {
-      if (e.key === "Tab") {
-        e.preventDefault();
-        const s = this.selectionStart;
-        this.value =
-          this.value.substring(0, s) +
-          "  " +
-          this.value.substring(this.selectionEnd);
-        this.selectionStart = this.selectionEnd = s + 2;
-        updateLineNumbers();
-      }
-    });
+  document.getElementById('ui-editor-modal').addEventListener('keydown',e=>{
+    if(e.key==='Escape'){e.preventDefault();closeSourceEditor();return;}
+    if(e.key==='Tab'){const items=Array.from(e.currentTarget.querySelectorAll('button,textarea'));const first=items[0],last=items.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}
+  });
   document
     .getElementById("editor-area")
     .addEventListener("input", updateLineNumbers);
