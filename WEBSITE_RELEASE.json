@@ -385,6 +385,7 @@
   "site/data/cases/l11-strong_common-a1.50-b2.json": "811c8e7ddd801e006bd9fd9557ba003eb7c9b1b96fdd78fe595858c10cec6d8e",
   "site/data/cases/l11-strong_common-a1.50-b5.json": "e36ea1c7dbde8612e39391b3a51f808be76280e6b2a35f5abc020df8367be652",
   "site/data/index.json": "0113a35dd88ff3ab340a5f930f290738c5833dd0e5664c7eb03200274237c72c",
-  "site/index.html": "623a71689087b0b500ed2e3dbbc460694e654fb484d1691f38a5a991be3c575d",
+  "site/favicon.svg": "ec814fcc86e5f3c76a973c98ced6a1692a69216686b825beb2945c659ef61bb6",
+  "site/index.html": "d9c34f01a753b38205a3c98641459851e2d4bec560b74396514c21f69dbeefb7",
   "site/style.css": "266d967125e3d5861329f62ed327dfd543bd193003aef2dd0fac2c3fb63c393d"
 }
