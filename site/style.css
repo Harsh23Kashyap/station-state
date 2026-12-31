@@ -3,3 +3,26 @@ html{font-size:calc(17px * var(--font-scale,1))}#ui-toolbar{position:relative!im
 #ui-edit-bar button{color:#253641!important;min-height:44px;min-width:36px}#ui-edit-bar button[onclick="saveEdits()"],#ui-edit-bar button[onclick="downloadEdits()"]{color:#fff!important}#ui-edit-bar select{color:#253641!important;background:#fff!important;min-height:44px}#ui-edit-bar button svg{color:#253641;stroke:currentColor}#ui-edit-bar>div:first-child{flex-wrap:wrap;gap:8px}#ui-edit-bar>div{flex-shrink:0}#ui-edit-bar [id$="-panel"] button{min-width:24px;min-height:24px}
 
 .eyebrow{letter-spacing:0;text-transform:none;font-weight:600}.brand{letter-spacing:0}button:disabled{cursor:default;opacity:.55}#ui-toolbar button{min-width:44px}#ui-edit-bar button[title]{min-width:44px}#ui-edit-bar select{font-size:14px}#ui-editor-modal>div>div:first-child{flex-wrap:wrap;gap:12px}#ui-editor-modal button{min-height:44px}#ui-editor-modal button:focus-visible{outline:3px solid #ffbc8a}#ui-editor-modal textarea{color:#f6f2e8!important}#tab-content,#tab-styles{color:#bdcaca!important}#ui-edit-bar>div:first-child>div{flex-wrap:wrap}#ui-edit-bar>div:first-child>div:first-child>span{color:#253641!important}.table-scroll{outline-offset:4px}.method-title{flex-wrap:wrap}.method-title>span:first-child{min-width:0}#settings legend{max-width:100%}
+@media (max-width: 400px) {
+  .map-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .map-grid > *,
+  .method-title > * {
+    min-inline-size: 0;
+  }
+  .method-title {
+    flex-wrap: wrap;
+    overflow-wrap: anywhere;
+  }
+  .method-value {
+    white-space: normal;
+  }
+  .finding strong {
+    font-size: 1.65rem;
+    overflow-wrap: anywhere;
+  }
+  #origin-values {
+    overflow-x: auto;
+  }
+}
